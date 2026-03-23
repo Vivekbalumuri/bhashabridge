@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BhashaBridge</title>
+  <style>
+    :root {
+      --saffron: #E8621A;
+      --teal: #1A9E8F;
+      --ink: #1A1A2E;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+      --bg: #FAFAFA;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--ink);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--saffron), var(--teal));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; color: white; font-size: 18px;
+    }
+    header h1 { color: white; font-size: 20px; font-weight: 700; }
+    header span { color: rgba(255,255,255,0.5); font-size: 14px; margin-left: 4px; }
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex; gap: 24px;
+    }
+    nav a {
+      color: var(--muted); text-decoration: none;
+      font-size: 14px; font-weight: 500;
+      padding-bottom: 2px;
+    }
+    nav a.active {
+      color: var(--saffron);
+      border-bottom: 2px solid var(--saffron);
+    }
+    nav a:hover { color: var(--saffron); }
+    .container {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+    .badge {
+      display: inline-block;
+      background: #FEF3E8;
+      color: var(--saffron);
+      border: 1px solid #FBBF7A;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+    h2.page-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta strong { color: var(--ink); }
+    .toc {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    .toc h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 16px;
+    }
+    .toc li a {
+      color: var(--teal);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .toc li a:hover { text-decoration: underline; }
+    section {
+      margin-bottom: 40px;
+      scroll-margin-top: 80px;
+    }
+    h3.section-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+      padding-left: 12px;
+      border-left: 3px solid var(--saffron);
+    }
+    p { margin-bottom: 12px; font-size: 15px; color: #374151; }
+    ul, ol { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; font-size: 15px; color: #374151; }
+    .highlight-box {
+      background: #F0FDF9;
+      border: 1px solid #6EE7D4;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #0F5349;
+    }
+    .highlight-box strong { display: block; margin-bottom: 4px; }
+    .warn-box {
+      background: #FEF9E8;
+      border: 1px solid #FCD34D;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #7C4A00;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th {
+      background: #F3F4F6;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      color: #374151;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #F9FAFB; }
+    a { color: var(--teal); }
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,0.7); }
+    @media (max-width: 600px) {
+      .toc ol { grid-template-columns: 1fr; }
+      h2.page-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">B</div>
+  <div>
+    <h1>BhashaBridge <span>Legal</span></h1>
+  </div>
+</header>
+
+<nav>
+  <a href="privacy.html" class="active">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+</nav>
+
+<div class="container">
+
+  <div class="badge">PRIVACY POLICY</div>
+  <h2 class="page-title">Privacy Policy</h2>
+  <div class="meta">
+    <strong>Effective date:</strong> 1 January 2025 &nbsp;·&nbsp;
+    <strong>Last updated:</strong> 1 June 2025 &nbsp;·&nbsp;
+    <strong>App:</strong> BhashaBridge (Android) &nbsp;·&nbsp;
+    <strong>Developer:</strong> Vivek Balumuri
+  </div>
+
+  <div class="toc">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#data-collected">Data We Collect</a></li>
+      <li><a href="#how-used">How We Use Your Data</a></li>
+      <li><a href="#google-signin">Google Sign-In & Firebase</a></li>
+      <li><a href="#admob">Advertising (AdMob)</a></li>
+      <li><a href="#billing">Subscriptions & Billing</a></li>
+      <li><a href="#notifications">Push Notifications (FCM)</a></li>
+      <li><a href="#data-sharing">Data Sharing</a></li>
+      <li><a href="#retention">Data Retention</a></li>
+      <li><a href="#account-deletion">Account Deletion</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section id="overview">
+    <h3 class="section-title">1. Overview</h3>
+    <p>BhashaBridge ("we", "our", or "us") is a South Indian language learning app developed by Vivek Balumuri. This Privacy Policy explains what personal information we collect when you use BhashaBridge on Android, how we use it, and what rights you have over your data.</p>
+    <p>By using BhashaBridge you agree to the practices described in this policy. If you do not agree, please do not use the app.</p>
+    <div class="highlight-box">
+      <strong>Our commitment</strong>
+      We collect only what is necessary to provide the service. We do not sell your personal data to third parties. We do not show ads to premium subscribers.
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="data-collected">
+    <h3 class="section-title">2. Data We Collect</h3>
+    <table>
+      <tr>
+        <th>Category</th>
+        <th>Examples</th>
+        <th>Purpose</th>
+      </tr>
+      <tr>
+        <td><strong>Account data</strong></td>
+        <td>Name, email address, password (hashed), profile photo URL (Google Sign-In only)</td>
+        <td>Create and manage your account</td>
+      </tr>
+      <tr>
+        <td><strong>Learning data</strong></td>
+        <td>Lessons completed, quiz scores, streak count, XP, daily goal, native language, learning direction</td>
+        <td>Track your progress and personalise lessons</td>
+      </tr>
+      <tr>
+        <td><strong>Device & usage data</strong></td>
+        <td>FCM push token, app version, in-app events (lesson started, quiz completed)</td>
+        <td>Send notifications, improve the app</td>
+      </tr>
+      <tr>
+        <td><strong>Payment data</strong></td>
+        <td>Subscription status, purchase token (Google Play only — we never see card details)</td>
+        <td>Verify Premium access</td>
+      </tr>
+      <tr>
+        <td><strong>Advertising data</strong></td>
+        <td>Ad interaction events, advertising ID (free users only, via Google AdMob)</td>
+        <td>Show relevant ads to free users</td>
+      </tr>
+    </table>
+    <p>We do not collect location data, contacts, camera or microphone access.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="how-used">
+    <h3 class="section-title">3. How We Use Your Data</h3>
+    <ul>
+      <li>Authenticate you and keep your account secure</li>
+      <li>Sync your learning progress across devices</li>
+      <li>Calculate and display streaks, XP and leaderboard rankings</li>
+      <li>Send daily reminder and streak notifications (only if enabled)</li>
+      <li>Serve ads via Google AdMob to free-tier users</li>
+      <li>Process Premium subscription purchases via Google Play Billing</li>
+      <li>Respond to support requests</li>
+      <li>Detect and prevent fraud or abuse</li>
+    </ul>
+    <p>We do not use your data for automated decision-making or profiling beyond what is necessary to operate the app.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="google-signin">
+    <h3 class="section-title">4. Google Sign-In & Firebase</h3>
+    <p>BhashaBridge offers sign-in via Google. When you use Google Sign-In, Google shares your name, email address, and profile photo with us via Firebase Authentication. We store your name and email in our database (Supabase, hosted on AWS). We do not store your Google password.</p>
+    <p>We use the following Firebase services:</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> — to verify your identity</li>
+      <li><strong>Firebase Cloud Messaging (FCM)</strong> — to deliver push notifications</li>
+      <li><strong>Firebase Analytics</strong> — to understand how the app is used (anonymised)</li>
+    </ul>
+    <p>Firebase is operated by Google LLC. For more information see <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a> and <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="admob">
+    <h3 class="section-title">5. Advertising — Google AdMob</h3>
+    <p>Free-tier users see advertisements served by <strong>Google AdMob</strong>. AdMob may use your advertising ID and in-app behaviour to personalise ads. We use the following ad formats:</p>
+    <ul>
+      <li><strong>Rewarded ads</strong> — optional; watch to restore a life</li>
+      <li><strong>Interstitial ads</strong> — shown between quizzes (every 2nd quiz)</li>
+      <li><strong>Banner ads</strong> — shown on main screens</li>
+    </ul>
+    <div class="warn-box">
+      <strong>Premium subscribers see no ads.</strong> Upgrading to BhashaBridge Premium removes all advertising entirely.
+    </div>
+    <p>AdMob is subject to Google's advertising policies. You can opt out of personalised ads at any time via <strong>Settings → Google → Ads → Opt out of Ads Personalisation</strong> on your Android device. For more information see <a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Privacy</a>.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="billing">
+    <h3 class="section-title">6. Subscriptions & Billing</h3>
+    <p>BhashaBridge offers a Premium subscription (monthly and annual) processed entirely through <strong>Google Play Billing</strong>. We never receive or store your payment card details — all payment processing is handled by Google.</p>
+    <p>We receive from Google Play:</p>
+    <ul>
+      <li>Your subscription status (active / expired / cancelled)</li>
+      <li>Purchase token (to verify entitlement on our server)</li>
+      <li>Subscription start and expiry dates</li>
+    </ul>
+    <p>Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date. Manage or cancel your subscription at any time via <strong>Google Play → Subscriptions</strong>.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="notifications">
+    <h3 class="section-title">7. Push Notifications (FCM)</h3>
+    <p>BhashaBridge uses <strong>Firebase Cloud Messaging (FCM)</strong> to send push notifications including:</p>
+    <ul>
+      <li>Daily learning reminders (08:00 AM IST)</li>
+      <li>Streak-at-risk alerts (midnight IST)</li>
+      <li>Streak-lost notifications (09:00 AM IST)</li>
+      <li>Story and lesson unlock notifications</li>
+    </ul>
+    <p>We store your FCM device token in our database solely to deliver these notifications. You can disable notifications at any time via <strong>Settings → Notifications</strong> inside the app, or via your device's notification settings. When disabled, your FCM token is removed from our backend and no further notifications are sent.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="data-sharing">
+    <h3 class="section-title">8. Data Sharing</h3>
+    <p>We do not sell your personal data. We share data only with the following trusted third-party service providers, strictly to operate the app:</p>
+    <table>
+      <tr>
+        <th>Provider</th>
+        <th>Purpose</th>
+        <th>Privacy Policy</th>
+      </tr>
+      <tr>
+        <td>Supabase (AWS)</td>
+        <td>Database & authentication backend</td>
+        <td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td>
+      </tr>
+      <tr>
+        <td>Google Firebase</td>
+        <td>Authentication, push notifications, analytics</td>
+        <td><a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com</a></td>
+      </tr>
+      <tr>
+        <td>Google AdMob</td>
+        <td>Advertising (free users only)</td>
+        <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com</a></td>
+      </tr>
+      <tr>
+        <td>Google Play</td>
+        <td>App distribution & billing</td>
+        <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com</a></td>
+      </tr>
+      <tr>
+        <td>Render.com</td>
+        <td>Backend API hosting</td>
+        <td><a href="https://render.com/privacy" target="_blank">render.com/privacy</a></td>
+      </tr>
+    </table>
+    <p>We may disclose your information if required by Indian law, court order, or to protect the rights and safety of users.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="retention">
+    <h3 class="section-title">9. Data Retention</h3>
+    <p>We retain your personal data for as long as your account is active. If you delete your account, we permanently delete all associated personal data within <strong>30 days</strong>, except where retention is required by applicable law.</p>
+    <p>Anonymised and aggregated usage statistics (with no personal identifiers) may be retained indefinitely for product improvement.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="account-deletion">
+    <h3 class="section-title">10. Account Deletion</h3>
+    <p>You have the right to delete your account and all associated data at any time. To delete your account:</p>
+    <ul>
+      <li>Open BhashaBridge → <strong>Settings → Danger Zone → Delete Account</strong></li>
+      <li>Confirm by typing "DELETE" and tapping the button</li>
+    </ul>
+    <p>This will permanently delete your profile, progress, streak, leaderboard data, and FCM token from our servers within 30 days.</p>
+    <div class="highlight-box">
+      <strong>Can't access the app?</strong>
+      Email us at <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a> with the subject "Account Deletion Request" and we will manually delete your data within 7 business days.
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section id="children">
+    <h3 class="section-title">11. Children's Privacy (COPPA)</h3>
+    <p>BhashaBridge is a general-audience language learning app intended for users aged <strong>13 and above</strong>. We do not knowingly collect personal information from children under 13.</p>
+    <p>If you are a parent or guardian and believe your child under 13 has created an account, please contact us immediately at <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a>. We will promptly delete the account and all associated data.</p>
+    <p>If you are between 13 and 18, please ensure a parent or guardian has reviewed this policy before you use the app.</p>
+  </section>
+
+  <!-- 12 -->
+  <section id="security">
+    <h3 class="section-title">12. Security</h3>
+    <p>We implement appropriate technical and organisational measures to protect your personal data, including:</p>
+    <ul>
+      <li>HTTPS encryption for all data in transit</li>
+      <li>Passwords are hashed using industry-standard algorithms — we never store plain-text passwords</li>
+      <li>JWT tokens with short expiry and refresh token rotation</li>
+      <li>Database access restricted to our backend API only</li>
+      <li>Row-level security (RLS) enforced on all database tables</li>
+    </ul>
+    <p>No method of transmission over the internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+  </section>
+
+  <!-- 13 -->
+  <section id="changes">
+    <h3 class="section-title">13. Changes to This Policy</h3>
+    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. For significant changes, we will notify you via a push notification or in-app message.</p>
+    <p>Continued use of BhashaBridge after changes constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 14 -->
+  <section id="contact">
+    <h3 class="section-title">14. Contact Us</h3>
+    <p>If you have any questions, concerns or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+    <div class="highlight-box">
+      <strong>BhashaBridge — Privacy</strong>
+      Developer: Vivek Balumuri<br/>
+      Email: <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a><br/>
+      Response time: Within 7 business days
+    </div>
+    <p>This app is governed by the laws of India. Any disputes shall be subject to the jurisdiction of courts in India.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2025 BhashaBridge · Vivek Balumuri · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</footer>
+
+</body>
+</html>

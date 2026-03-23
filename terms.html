@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — BhashaBridge</title>
+  <style>
+    :root {
+      --saffron: #E8621A;
+      --teal: #1A9E8F;
+      --ink: #1A1A2E;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+      --bg: #FAFAFA;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--ink);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--saffron), var(--teal));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; color: white; font-size: 18px;
+    }
+    header h1 { color: white; font-size: 20px; font-weight: 700; }
+    header span { color: rgba(255,255,255,0.5); font-size: 14px; margin-left: 4px; }
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex; gap: 24px;
+    }
+    nav a {
+      color: var(--muted); text-decoration: none;
+      font-size: 14px; font-weight: 500;
+      padding-bottom: 2px;
+    }
+    nav a.active {
+      color: var(--saffron);
+      border-bottom: 2px solid var(--saffron);
+    }
+    nav a:hover { color: var(--saffron); }
+    .container {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+    .badge {
+      display: inline-block;
+      background: #EEF2FF;
+      color: #4F46E5;
+      border: 1px solid #C7D2FE;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+    h2.page-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta strong { color: var(--ink); }
+    .toc {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    .toc h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 16px;
+    }
+    .toc li a {
+      color: var(--teal);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .toc li a:hover { text-decoration: underline; }
+    section {
+      margin-bottom: 40px;
+      scroll-margin-top: 80px;
+    }
+    h3.section-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+      padding-left: 12px;
+      border-left: 3px solid #4F46E5;
+    }
+    p { margin-bottom: 12px; font-size: 15px; color: #374151; }
+    ul, ol { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; font-size: 15px; color: #374151; }
+    .highlight-box {
+      background: #F0FDF9;
+      border: 1px solid #6EE7D4;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #0F5349;
+    }
+    .highlight-box strong { display: block; margin-bottom: 4px; }
+    .warn-box {
+      background: #FEF9E8;
+      border: 1px solid #FCD34D;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #7C4A00;
+    }
+    .warn-box strong { display: block; margin-bottom: 4px; }
+    a { color: var(--teal); }
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,0.7); }
+    @media (max-width: 600px) {
+      .toc ol { grid-template-columns: 1fr; }
+      h2.page-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">B</div>
+  <div>
+    <h1>BhashaBridge <span>Legal</span></h1>
+  </div>
+</header>
+
+<nav>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html" class="active">Terms of Service</a>
+</nav>
+
+<div class="container">
+
+  <div class="badge">TERMS OF SERVICE</div>
+  <h2 class="page-title">Terms of Service</h2>
+  <div class="meta">
+    <strong>Effective date:</strong> 1 January 2025 &nbsp;·&nbsp;
+    <strong>Last updated:</strong> 1 June 2025 &nbsp;·&nbsp;
+    <strong>App:</strong> BhashaBridge (Android) &nbsp;·&nbsp;
+    <strong>Developer:</strong> Vivek Balumuri
+  </div>
+
+  <div class="toc">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#eligibility">Eligibility</a></li>
+      <li><a href="#account">Your Account</a></li>
+      <li><a href="#license">License to Use</a></li>
+      <li><a href="#free-premium">Free & Premium Plans</a></li>
+      <li><a href="#subscriptions">Subscriptions & Billing</a></li>
+      <li><a href="#refunds">Refunds</a></li>
+      <li><a href="#conduct">Acceptable Use</a></li>
+      <li><a href="#content">User Content</a></li>
+      <li><a href="#ip">Intellectual Property</a></li>
+      <li><a href="#termination">Termination</a></li>
+      <li><a href="#disclaimer">Disclaimers</a></li>
+      <li><a href="#liability">Limitation of Liability</a></li>
+      <li><a href="#governing">Governing Law</a></li>
+      <li><a href="#changes">Changes to Terms</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section id="acceptance">
+    <h3 class="section-title">1. Acceptance of Terms</h3>
+    <p>By downloading, installing or using BhashaBridge ("the App"), you agree to be bound by these Terms of Service ("Terms"). These Terms form a legally binding agreement between you and Vivek Balumuri ("Developer", "we", "us", or "our").</p>
+    <p>If you do not agree to these Terms, do not use the App. Your continued use of the App constitutes ongoing acceptance of these Terms.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="eligibility">
+    <h3 class="section-title">2. Eligibility</h3>
+    <p>You must be at least <strong>13 years of age</strong> to use BhashaBridge. If you are between 13 and 18, you confirm that your parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p>
+    <p>By using the App you represent and warrant that you meet these eligibility requirements.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="account">
+    <h3 class="section-title">3. Your Account</h3>
+    <p>You may register using an email address and password, or via Google Sign-In. You are responsible for:</p>
+    <ul>
+      <li>Keeping your login credentials confidential</li>
+      <li>All activity that occurs under your account</li>
+      <li>Notifying us immediately of any unauthorised use at <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a></li>
+    </ul>
+    <p>You may not create more than one account per person. We reserve the right to suspend or terminate accounts that we reasonably believe are duplicates or fraudulent.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="license">
+    <h3 class="section-title">4. License to Use</h3>
+    <p>We grant you a limited, non-exclusive, non-transferable, revocable licence to use BhashaBridge on your Android device solely for personal, non-commercial language learning purposes.</p>
+    <p>This licence does not permit you to:</p>
+    <ul>
+      <li>Copy, modify, or distribute the App or any part of it</li>
+      <li>Reverse engineer, decompile or disassemble the App</li>
+      <li>Use the App for any commercial purpose</li>
+      <li>Sublicense or resell access to the App</li>
+      <li>Use automated bots, scrapers or scripts to interact with the App</li>
+    </ul>
+  </section>
+
+  <!-- 5 -->
+  <section id="free-premium">
+    <h3 class="section-title">5. Free & Premium Plans</h3>
+    <p><strong>Free plan:</strong> Access to Tier 1 lessons, MCQ quizzes, the Final Exam, the Daily Word, referral rewards, and limited lives (3 hearts, replenished every 4 hours). Free users see advertisements via Google AdMob.</p>
+    <p><strong>Premium plan:</strong> Unlimited lives, all lesson tiers, all quiz types (MCQ, True/False, Tap Correct), the Leaderboard, Ravi's Story mode, no advertisements, and early access to new features.</p>
+    <div class="warn-box">
+      <strong>Feature availability</strong>
+      We may add, modify or remove features from either plan at any time with reasonable notice. We will not remove core functionality from active paid subscriptions without notice.
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="subscriptions">
+    <h3 class="section-title">6. Subscriptions & Billing</h3>
+    <p>BhashaBridge Premium is available as a <strong>monthly</strong> or <strong>annual</strong> auto-renewing subscription, processed through Google Play Billing.</p>
+    <ul>
+      <li>Subscription charges are billed to your Google Play account at confirmation of purchase</li>
+      <li>Subscriptions <strong>auto-renew</strong> unless cancelled at least 24 hours before the renewal date</li>
+      <li>You can manage or cancel your subscription at any time via <strong>Google Play → Subscriptions</strong></li>
+      <li>Cancellation takes effect at the end of the current billing period — you retain Premium access until then</li>
+      <li>Prices may change with 30 days' notice</li>
+    </ul>
+    <p>We do not process payments directly — all billing is handled by Google Play. We never see your payment card details.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="refunds">
+    <h3 class="section-title">7. Refunds</h3>
+    <p>Refunds for Google Play purchases are subject to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank">Google Play's refund policy</a>. You may request a refund within 48 hours of purchase directly through Google Play.</p>
+    <p>For refund requests outside the Google Play window, please contact us at <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a>. We handle refund requests on a case-by-case basis.</p>
+    <p>Referral reward days (free Premium) are non-transferable and have no monetary value.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="conduct">
+    <h3 class="section-title">8. Acceptable Use</h3>
+    <p>You agree not to use BhashaBridge to:</p>
+    <ul>
+      <li>Violate any applicable law or regulation in India or your local jurisdiction</li>
+      <li>Attempt to gain unauthorised access to our systems, servers or databases</li>
+      <li>Interfere with or disrupt the App or servers connected to the App</li>
+      <li>Use the referral system fraudulently (e.g. self-referrals, fake accounts)</li>
+      <li>Impersonate any person or entity</li>
+      <li>Transmit any harmful, offensive or illegal content</li>
+    </ul>
+    <p>We reserve the right to suspend or permanently ban accounts that violate these rules.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="content">
+    <h3 class="section-title">9. User Content</h3>
+    <p>BhashaBridge does not currently allow users to post public content. If you submit feedback, ideas or suggestions via the in-app feedback form, you grant us a non-exclusive, royalty-free, worldwide licence to use that feedback to improve the App without any obligation to compensate you.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="ip">
+    <h3 class="section-title">10. Intellectual Property</h3>
+    <p>All content in BhashaBridge — including lesson content, vocabulary, story narratives, UI design, illustrations, and the BhashaBridge name and logo — is owned by Vivek Balumuri and protected by applicable intellectual property laws.</p>
+    <p>Nothing in these Terms transfers any intellectual property rights to you. You may not reproduce, distribute or create derivative works from our content without prior written permission.</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="termination">
+    <h3 class="section-title">11. Termination</h3>
+    <p>You may stop using the App and delete your account at any time via <strong>Settings → Danger Zone → Delete Account</strong>.</p>
+    <p>We may suspend or terminate your access immediately, without notice, if you:</p>
+    <ul>
+      <li>Violate these Terms</li>
+      <li>Engage in fraudulent activity</li>
+      <li>Abuse the referral or rewards system</li>
+    </ul>
+    <p>Upon termination, your licence to use the App ceases immediately. Sections 10, 12, 13 and 14 survive termination.</p>
+  </section>
+
+  <!-- 12 -->
+  <section id="disclaimer">
+    <h3 class="section-title">12. Disclaimers</h3>
+    <p>BhashaBridge is provided <strong>"as is"</strong> and <strong>"as available"</strong> without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+    <p>We do not warrant that:</p>
+    <ul>
+      <li>The App will be available at all times or free from errors</li>
+      <li>Learning outcomes will be achieved — results depend on individual effort and practice</li>
+      <li>Content is always accurate, complete or up to date</li>
+    </ul>
+  </section>
+
+  <!-- 13 -->
+  <section id="liability">
+    <h3 class="section-title">13. Limitation of Liability</h3>
+    <p>To the maximum extent permitted by applicable Indian law, Vivek Balumuri shall not be liable for any indirect, incidental, special, consequential or punitive damages arising from your use of BhashaBridge, including but not limited to loss of data, loss of profits, or loss of progress.</p>
+    <p>Our total liability to you for any claim arising from your use of the App shall not exceed the amount you paid us (if any) in the 3 months preceding the claim.</p>
+  </section>
+
+  <!-- 14 -->
+  <section id="governing">
+    <h3 class="section-title">14. Governing Law</h3>
+    <p>These Terms are governed by and construed in accordance with the laws of <strong>India</strong>. Any dispute arising from these Terms or your use of BhashaBridge shall be subject to the exclusive jurisdiction of the courts of India.</p>
+  </section>
+
+  <!-- 15 -->
+  <section id="changes">
+    <h3 class="section-title">15. Changes to Terms</h3>
+    <p>We may update these Terms from time to time. We will notify you of material changes via a push notification or in-app message at least 7 days before they take effect. The updated Terms will also be posted here with a new "Last updated" date.</p>
+    <p>Continued use of the App after changes take effect constitutes your acceptance of the updated Terms.</p>
+  </section>
+
+  <!-- 16 -->
+  <section id="contact">
+    <h3 class="section-title">16. Contact</h3>
+    <p>Questions about these Terms? We're happy to help:</p>
+    <div class="highlight-box">
+      <strong>BhashaBridge — Legal</strong>
+      Developer: Vivek Balumuri<br/>
+      Email: <a href="mailto:balumurivivek2678@gmail.com">balumurivivek2678@gmail.com</a><br/>
+      Response time: Within 7 business days
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2025 BhashaBridge · Vivek Balumuri · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</footer>
+
+</body>
+</html>
